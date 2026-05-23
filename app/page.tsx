@@ -48,7 +48,7 @@ export default function DashboardPage() {
       </div>
 
       {/* Stats row */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 14, marginBottom: 28 }}>
+      <div className="stats-grid">
         <StatCard
           label="Treasury Value"
           value={formatCurrency(DAO_STATS.treasuryValue)}
@@ -79,7 +79,7 @@ export default function DashboardPage() {
         />
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 340px', gap: 20 }}>
+      <div className="dashboard-grid">
         {/* Left column */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
           {/* Treasury chart */}

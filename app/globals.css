@@ -514,6 +514,49 @@ html, body {
   text-transform: uppercase; letter-spacing: .05em;
 }
 
+/* ── Responsive layout helpers ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .page-content {
+    padding: 20px 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .stat-value { font-size: 22px; }
+  .page-content { padding: 16px 14px; }
+  .sidebar { width: 56px; overflow: hidden; }
+  .sidebar .nav-item span:not(.nav-badge) { display: none; }
+  .sidebar .nav-section-label { display: none; }
+  .sidebar .logo-text { display: none; }
+  .sidebar-footer p { display: none; }
+}
+
 /* ── Recharts overrides ── */
 .recharts-tooltip-wrapper .recharts-default-tooltip {
   background: var(--bg-elevated) !important;
